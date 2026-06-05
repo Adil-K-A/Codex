@@ -1,0 +1,8 @@
+<h2>FAQ</h2>
+<input placeholder="Search FAQs (bonus)" [(ngModel)]="query" (input)="onSearch()" />
+<div class="faq-list">
+  <div *ngFor="let f of filtered" class="faq-item" [class.open]="f.open" (click)="toggle(f)">
+    <div class="faq-question"><strong>{{ f.question }}</strong><span>{{ f.open ? '−' : '+' }}</span></div>
+    <div class="faq-answer"><p>{{ f.answer }}</p></div>
+  </div>
+</div>
