@@ -1,0 +1,6 @@
+@import '../shared/form-styles.css';
+
+.faq-item { border-bottom: 1px solid #f1f5f9; padding: 0.6rem 0; cursor: pointer; }
+.faq-question { display: flex; justify-content: space-between; align-items: center; }
+.faq-answer { max-height: 0; overflow: hidden; transition: all 240ms ease; color: var(--muted); margin-top: 0.5rem; }
+.faq-item.open .faq-answer { max-height: 400px; }
