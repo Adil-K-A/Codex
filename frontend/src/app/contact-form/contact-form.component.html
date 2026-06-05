@@ -1,0 +1,39 @@
+<h2>Contact Us</h2>
+<form [formGroup]="form" (ngSubmit)="onSubmit()" novalidate>
+  <label>
+    Name
+    <input formControlName="name" />
+    <div class="error" *ngIf="form.get('name')?.touched && form.get('name')?.invalid">Name is required</div>
+  </label>
+
+  <label>
+    Email
+    <input formControlName="email" />
+    <div class="error" *ngIf="form.get('email')?.touched && form.get('email')?.invalid">
+      Enter a valid email
+    </div>
+  </label>
+
+  <label>
+    Subject
+    <select formControlName="subject">
+      <option>General</option>
+      <option>Request a Quote</option>
+      <option>Support</option>
+      <option>Other</option>
+    </select>
+  </label>
+
+  <label>
+    Message
+    <textarea formControlName="message"></textarea>
+    <div class="error" *ngIf="form.get('message')?.touched && form.get('message')?.invalid">
+      Message must be at least 10 characters
+    </div>
+  </label>
+
+  <button type="submit" [disabled]="sending">Send Message</button>
+  <div id="formStatus" role="status" aria-live="polite"
+       [class.status-success]="statusType === 'success'"
+       [class.status-error]="statusType === 'error'">{{ status }}</div>
+</form>
