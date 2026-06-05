@@ -1,0 +1,14 @@
+{
+  "name": "dreaserous-frontend-tests",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "jest --forceExit"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "ts-jest": "^29.0.0",
+    "typescript": "~5.2.0",
+    "@types/jest": "^29.0.0"
+  }
+}
